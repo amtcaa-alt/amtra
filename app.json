@@ -8,7 +8,9 @@
     "splash": {
       "backgroundColor": "#F5F5F7"
     },
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.transactionrecorder.app"
@@ -22,6 +24,12 @@
     "scheme": "transaction-recorder",
     "web": {
       "bundler": "metro"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "283f0c70-34d6-44e9-8a53-2daf9308f58b"
+      }
+    },
+    "owner": "manusai"
   }
 }
