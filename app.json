@@ -4,7 +4,6 @@
     "slug": "transaction-recorder",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "splash": {
       "backgroundColor": "#F5F5F7"
@@ -21,9 +20,8 @@
       "package": "com.transactionrecorder.app"
     },
     "scheme": "transaction-recorder",
-    "plugins": [
-      "expo-web-browser",
-      "expo-crypto"
-    ]
+    "web": {
+      "bundler": "metro"
+    }
   }
 }
